@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: find-library
+  ai:
+    mcp:
+      server:
+        name: find-library-mcp
+        version: 0.0.1
+        protocol: STREAMABLE
+        type: SYNC
+
+server:
+  port: 8080
+
+find-library:
+  watchlist-file: ${user.home}/.find-library/watchlist.json
+  libraries:
+    mapo:
+      display-name: 마포구립서강도서관
+      base-url: https://mplib.mapo.go.kr/sglib
+      search-path: /MENU1172/PGM3007/plusSearchSimple.do
+    mullae:
+      display-name: 문래정보도서관
+      base-url: https://www.ydplib.or.kr/mllib
+      search-path: /menu/10164/program/30001/plusSearchSimple.do
